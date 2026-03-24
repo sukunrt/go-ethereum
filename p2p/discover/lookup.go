@@ -242,7 +242,7 @@ func (it *lookupIterator) lookupFailed(tab *Table, timeout time.Duration) {
 // slowdown applies a delay between creating lookups. This exists to prevent hot-spinning
 // in some test environments where lookups don't yield any results.
 func (it *lookupIterator) slowdown() {
-	const minInterval = 1 * time.Second
+	const minInterval = 100 * time.Millisecond
 
 	now := time.Now()
 	diff := now.Sub(it.lastLookup)

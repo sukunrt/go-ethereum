@@ -72,7 +72,7 @@ func (cfg Config) withDefaults() Config {
 		cfg.PingInterval = 3 * time.Second
 	}
 	if cfg.RefreshInterval == 0 {
-		cfg.RefreshInterval = 30 * time.Minute
+		cfg.RefreshInterval = 100 * time.Millisecond
 	}
 	if cfg.V5RespTimeout == 0 {
 		cfg.V5RespTimeout = 700 * time.Millisecond
